@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10090d">
+  <title>Forever Yours | A Birthday Surprise</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading Forever Yours">
+    <div class="preloader-content">
+      <img class="preloader-logo" src="assets/img/logo/1.png" alt="Forever Yours logo">
+      <span class="preloader-heart" aria-hidden="true">♥</span>
+      <p>Loading Our story...</p>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Forever Yours — Home">
+      <img src="assets/img/logo/1.png" alt="Friend to Loves — From Friends to Forever">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#memories">Our Moments</a>
+      <a href="#letter">Forever</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home" aria-label="Birthday highlights">
+      <div class="hero-slides">
+        <section class="hero-slide hero-slide-story is-active" aria-roledescription="slide" aria-label="1 of 2" aria-hidden="false">
+          <div class="hero-inner">
+            <div class="eyebrow">A little something made just for you</div>
+            <h1 class="serif">Our Story,<br><em>made with love.</em></h1>
+            <p>Today is all about celebrating you — your smile, your heart, and all the little things that make you wonderfully you.</p>
+            <a class="btn" id="startBtn" href="#story">Explore Our Story <span class="heart" aria-hidden="true">♥</span></a>
+          </div>
+        </section>
+        <section class="hero-slide hero-slide-moments" aria-roledescription="slide" aria-label="2 of 2" aria-hidden="true">
+          <div class="hero-inner">
+            <div class="eyebrow">Our favourite chapters</div>
+            <h1 class="serif">Our Moments,<br><em>forever treasured.</em></h1>
+            <p>A little gallery of the smiles, adventures, and small moments that mean everything.</p>
+            <a class="btn" href="#memories">Explore Our Gallery <span class="heart" aria-hidden="true">♥</span></a>
+          </div>
+        </section>
+      </div>
+      <div class="slider-controls" aria-label="Banner slide controls">
+        <div class="slider-dots">
+          <button class="slider-dot is-active" type="button" data-slide-to="0" aria-label="Show Our Story slide" aria-pressed="true"></button>
+          <button class="slider-dot" type="button" data-slide-to="1" aria-label="Show Our Moments slide" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="scroll-note">A story made with love · scroll to explore</div>
+    </header>
+
+    <section id="story">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow">From college friends to forever</div><h2 class="serif">Our story, <em>our way.</em></h2><p>It began with long conversations, grew through every change, and became our love story in January 2025.</p></div>
+        <div class="story-layout">
+          <figure class="story-photo reveal">
+            <img src="assets/img/banner2.png" alt="The two of us together beneath a heart of roses" loading="lazy">
+            <span class="story-photo-heart" aria-hidden="true">♥</span>
+            <figcaption>One journey, two hearts <span aria-hidden="true">♡</span></figcaption>
+          </figure>
+          <div class="story-timeline">
+            <article class="story-chapter reveal">
+              <div class="story-date">2023 <span aria-hidden="true">♥</span></div>
+              <h3>It started with friendship</h3>
+              <p>We met in college and started out as friends. You always had so much to say, and I was happy just listening. Before long, our conversations lasted four or five hours—we were building something special without even knowing it.</p>
+            </article>
+            <article class="story-chapter reveal">
+              <div class="story-date">Growing together <span aria-hidden="true">♥</span></div>
+              <h3>You helped me become better</h3>
+              <p>You encouraged me to work on myself, leave smoking and drinking behind, and handle my anger. You asked me to make promises, and little by little I began changing. Your belief in me made me want to be someone better.</p>
+            </article>
+            <article class="story-chapter reveal">
+              <div class="story-date">A change of heart <span aria-hidden="true">♥</span></div>
+              <h3>When friendship became more</h3>
+              <p>After college, I moved to Bangalore. When your family began talking about marriage, you realized how much you cared, and it was an emotional time for you and your friends. You called and told me how you felt, but I was afraid of changing our friendship and didn't know how to answer. When we met during that time, my feelings began to change too. I told you how I felt, even though you weren't ready to say yes yet.</p>
+            </article>
+            <article class="story-chapter reveal">
+              <div class="story-date">January 2025 <span aria-hidden="true">♥</span></div>
+              <h3>The beginning of us</h3>
+              <p>Life brought us both to Chennai for work. It was your first time travelling away from your family for a job, and you trusted me enough to make that journey. I came to pick you up, and we went to Mahabalipuram, where I opened my heart to you. You were almost ready to say yes. After going home and coming back, you gave me your answer—and January 2025 became the month we officially began our story of love.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="memories">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow">Our favourite chapters</div><h2 class="serif">Our <em>memories.</em></h2><p>Every picture holds a little piece of our story.</p></div>
+        <div class="memories">
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A birthday memory together"><img src="assets/img/gallery/birthday1.jpeg" alt="A birthday memory together" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>A birthday to remember</strong><small>One of our happiest days</small><p>Celebrating you will always be one of my favorite things.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: Another special birthday memory"><img src="assets/img/gallery/birthday2.jpeg" alt="Another special birthday memory" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Another year, another memory</strong><small>Celebrating you</small><p>Every birthday gives us one more reason to smile together.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A day together in Chennai"><img src="assets/img/gallery/chennai-1.jpeg" alt="A day together in Chennai" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Our Chennai days</strong><small>A new chapter together</small><p>Our first time exploring Chennai together—visiting its tourist spots, enjoying every stop, and making a day I will always treasure.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A memory from our first movie outing"><img src="assets/img/gallery/first%20movie.jpeg" alt="A memory from our first movie outing" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Our first movie</strong><small>Lights, camera, us</small><p>The movie was lovely, but getting to share the day with you was my favorite part.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A photo from our movie outing"><img src="assets/img/gallery/first%20movie1.jpeg" alt="A photo from our movie outing" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Movie-day smiles</strong><small>A simple day made special</small><p>One ordinary outing that became a memory I still treasure.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A photo from our first temple ride"><img src="assets/img/gallery/first-ridetemple.jpeg" alt="A photo from our first temple ride" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Our first ride</strong><small>An adventure together</small><p>Every little adventure feels better when you are beside me.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: Another moment from our temple ride"><img src="assets/img/gallery/first-ridetemple2.jpeg" alt="Another moment from our temple ride" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>A day to remember</strong><small>Every mile with you</small><p>A beautiful day, a peaceful place, and the best company.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A photo from our first trip"><img src="assets/img/gallery/firsttrip1.jpeg" alt="A photo from our first trip" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Our first trip</strong><small>A little adventure for two</small><p>A new place to see and another happy story to keep.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: Another photo from our first trip"><img src="assets/img/gallery/firsttrip2.jpeg" alt="Another photo from our first trip" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>More trip memories</strong><small>Wish we could relive it</small><p>These are the moments I wish I could pause for a little longer.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A graduation celebration memory"><img src="assets/img/gallery/grduate1.jpeg" alt="A graduation celebration memory" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>A proud moment</strong><small>Celebrating how far you've come</small><p>I am so proud of everything you work hard for.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: Another photo from a graduation celebration"><img src="assets/img/gallery/grduate2.jpeg" alt="Another photo from a graduation celebration" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Graduation day</strong><small>So proud of you</small><p>A special milestone made even better by celebrating together.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: A temple visit together"><img src="assets/img/gallery/temple1.jpeg" alt="A temple visit together" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>A peaceful day together</strong><small>One of our temple visits</small><p>A quiet moment together that will always stay with me.</p></div></article>
+          <article class="memory reveal"><button class="gallery-photo" type="button" aria-label="View full-size photo: Another memory from a temple visit"><img src="assets/img/gallery/temple2.jpeg" alt="Another memory from a temple visit" loading="lazy"></button><div class="memory-copy"><span class="memory-heart" aria-hidden="true">♥</span><strong>Another little adventure</strong><small>Making memories wherever we go</small><p>With you, even a small outing becomes something special.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reasons">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow">If you ever need a reminder</div><h2 class="serif">Reasons you're <em>special.</em></h2></div>
+        <div class="reasons">
+          <div class="reason reveal"><div class="icon">✦</div><h3>Your kindness</h3><p>You're so innocent, sweet, and cute. Your gentle nature and adorable little ways make you impossible not to love.</p></div>
+          <div class="reason reveal"><div class="icon">♡</div><h3>Your smile</h3><p>I love looking into your eyes, especially the tiny mole in one of them. It's a little detail that makes your eyes even more special to me.</p></div>
+          <div class="reason reveal"><div class="icon">☾</div><h3>Your beautiful heart</h3><p>You're such a caring person, and you always know what is right and what is wrong. Your thoughtful heart inspires me every day.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="letter">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="eyebrow">From my heart to yours</div><h2 class="serif">A letter for <em>you.</em></h2></div>
+        <div class="letter-box reveal">
+          <div class="heart" style="font-size:1.8rem">♥</div>
+          <p>On your birthday, I just want you to know how much happiness you bring into my life. I hope this new year gives you countless reasons to smile, the courage to chase every dream, and all the love your heart can hold.</p>
+          <p>Keep being your wonderful self. You deserve beautiful things, today and every day. And no matter how many birthdays come and go, I'll always be cheering for you.</p>
+          <div class="sign">Forever yours ♡</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="surprise">
+      <div class="eyebrow">One last thing...</div>
+      <h2 class="serif">Make a wish, <em>birthday girl.</em></h2>
+      <p>I hope your day is as lovely, bright and unforgettable as you are. Here's to more smiles, more adventures and more beautiful memories.</p>
+      <button class="btn" id="surpriseBtn">Tap for one last surprise ♥</button>
+    </section>
+  </main>
+
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <div class="eyebrow">Today, tomorrow and always</div>
+      <h2 id="modalTitle">You are loved.</h2>
+      <p>Happy Birthday, beautiful! May this year bring you happiness that stays, dreams that come true, and moments that make your heart sparkle. Never forget how special you are. ❤️</p>
+      <div class="sign">With all my love ♡</div>
+    </div>
+  </div>
+
+  <dialog class="photo-viewer" id="photoViewer" aria-label="Full-size gallery photo">
+    <button class="photo-viewer-close" id="closePhotoViewer" type="button" aria-label="Close photo">×</button>
+    <img id="photoViewerImage" alt="">
+  </dialog>
+
+</body>
+</html>
