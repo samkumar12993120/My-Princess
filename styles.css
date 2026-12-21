@@ -735,6 +735,15 @@ footer {
   animation: float-up 4s linear forwards;
 }
 
+.section-bloom-heart {
+  position: fixed;
+  z-index: 19;
+  color: #ff8da9;
+  font-size: 19px;
+  pointer-events: none;
+  animation: heart-bloom 1.5s ease-out forwards;
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -762,6 +771,23 @@ footer {
   to {
     transform: translateY(-110vh) rotate(35deg);
     opacity: 0;
+  }
+}
+
+@keyframes heart-bloom {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(.25) rotate(-25deg);
+  }
+
+  35% {
+    opacity: .9;
+    transform: translate3d(calc(var(--heart-drift) * .35), -22px, 0) scale(1) rotate(8deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--heart-drift), -72px, 0) scale(.7) rotate(28deg);
   }
 }
 

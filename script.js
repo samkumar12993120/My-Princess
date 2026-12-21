@@ -242,6 +242,42 @@ function burstHearts(count) {
   }
 }
 
+function bloomSectionHearts(section) {
+  if (reducedMotion) {
+    return;
+  }
+
+  const bounds = section.getBoundingClientRect();
+  const originY = Math.min(Math.max(bounds.top + 80, 36), window.innerHeight - 36);
+
+  for (let index = 0; index < 5; index += 1) {
+    const heart = document.createElement("span");
+    heart.className = "section-bloom-heart";
+    heart.setAttribute("aria-hidden", "true");
+    heart.textContent = index % 2 === 0 ? "♥" : "♡";
+    heart.style.left = `${window.innerWidth * (0.35 + Math.random() * 0.3)}px`;
+    heart.style.top = `${originY}px`;
+    heart.style.setProperty("--heart-drift", `${Math.random() * 100 - 50}px`);
+    heart.style.animationDelay = `${index * 70}ms`;
+    document.body.appendChild(heart);
+    window.setTimeout(() => heart.remove(), 1500 + index * 70);
+  }
+}
+
+const pageSections = document.querySelectorAll("main > .hero, main > section");
+if ("IntersectionObserver" in window && !reducedMotion) {
+  const sectionBloomObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        bloomSectionHearts(entry.target);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  pageSections.forEach((section) => sectionBloomObserver.observe(section));
+}
+
 const revealElements = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
